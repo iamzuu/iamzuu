@@ -25,4 +25,4 @@ and signed over-the-air (OTA) updates.
 I've co-authored ~10 IEEE papers on applied cryptography for constrained devices.
 
 ### 📫 Reach me
-- LinkedIn: [Muhammad Zuhri Pascananda Aulia](your-linkedin-url)
+- LinkedIn: [Muhammad Zuhri Pascananda Aulia](https://www.linkedin.com/in/muhammad-zuhri-pascananda-aulia/)
