@@ -3,7 +3,7 @@
 
 # Hi, I'm Zu 👋
 
-Hardware cryptography engineering student at Politeknik Siber dan Sandi Negara (Poltek SSN), Indonesia.
+Hardware and Cyptography Enthusiast from Indonesia.
 I work on **embedded security** 
 
 Making small, resource-constrained devices actually secure.
