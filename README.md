@@ -4,7 +4,9 @@
 # Hi, I'm Zu 👋
 
 Hardware cryptography engineering student at Politeknik Siber dan Sandi Negara (Poltek SSN), Indonesia.
-I work on **embedded security** — making small, resource-constrained devices actually secure.
+I work on **embedded security** 
+
+Making small, resource-constrained devices actually secure.
 
 My focus: lightweight and post-quantum cryptography on microcontrollers, secure firmware,
 and signed over-the-air (OTA) updates.
